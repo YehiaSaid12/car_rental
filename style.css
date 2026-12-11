@@ -1,0 +1,33 @@
+body { background: #f4f7fb; color: #243447; }
+header { background: #172c46; color: white; padding: 1.2rem 5%; }
+header h1 { font-size: 1.6rem; margin-bottom: 1rem; }
+nav, .menu { display: flex; flex-wrap: wrap; gap: .65rem; align-items: center; }
+nav a { color: white; text-decoration: none; padding: .45rem .6rem; }
+nav a:hover { background: #315477; border-radius: .4rem; }
+nav form { margin: 0; padding: 0; background: transparent; }
+main { background: white; padding: 1.5rem; border-radius: .8rem; box-shadow: 0 2px 12px #172c4610; }
+h2 { margin-bottom: 1.2rem; }
+h3 { font-size: 1.2rem; }
+form { max-width: 720px; margin-bottom: 1rem; }
+label { display: block; margin-bottom: .8rem; font-weight: 500; }
+input:not([type=hidden]), select { display: block; width: 100%; padding: .45rem; border: 1px solid #cbd5e1; border-radius: .4rem; background: white; }
+button { background: #0d6efd; color: white; border: 0; border-radius: .4rem; padding: .5rem .9rem; }
+.menu { margin-bottom: 1.4rem; }
+.menu a { background: #e8f0ff; padding: .6rem .9rem; border-radius: .4rem; text-decoration: none; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit,minmax(230px,1fr)); gap: 1rem; margin-top: 1rem; }
+.cards article { background: #fff; border: 1px solid #dce4ef; border-radius: .65rem; padding: 1rem; }
+.cards article p { margin-bottom: .6rem; }
+.cards form { margin-top: .8rem; margin-bottom: 0; }
+.table-responsive { margin: 1rem 0; }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: .6rem; border-bottom: 1px solid #dce4ef; }
+th { background: #edf3fa; }
+@media print { header, button, .menu { display: none; } main { box-shadow: none; } }
+
+.search-form { max-width: none; }
+.search-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .5rem 1rem; }
+.search-grid label { margin-bottom: .35rem; min-width: 0; }
+.selectable-car { cursor: pointer; }
+.cards .selectable-car:hover, .cards .selected-car { border-color: #0d6efd; box-shadow: 0 0 0 2px #0d6efd !important; }
+@media (max-width: 800px) { .search-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 420px) { .search-grid { grid-template-columns: 1fr; } }
